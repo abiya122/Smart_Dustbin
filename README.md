@@ -38,6 +38,8 @@ Wiring diagram: [docs/figure2_wiring.png](docs/figure2_wiring.png)
 
 ## User Interface: Figma Design and Final Screens
 
+Figma file: https://www.figma.com/design/HEETEe1ETb3GHLMCHMb6oz/SMART_DUSTBIN_UI
+
 | Screen | Figma design (Weeks 2–3) | Final interface |
 |---|---|---|
 | Landing | ![Figma landing](docs/figma/figma_landing_hero.jpg) | ![Final landing](docs/ui_screens/6_landing.png) |
