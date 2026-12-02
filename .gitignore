@@ -1,0 +1,6 @@
+# Runtime logs and OS / editor junk
+*.log
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*

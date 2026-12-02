@@ -1,0 +1,15 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Serve dashboard (localhost:8000)",
+      "type": "process",
+      "command": "C:\\New folder\\php\\php.exe",
+      "args": ["-S", "localhost:8000", "-t", "${workspaceFolder}"],
+      "isBackground": true,
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "dedicated" },
+      "group": { "kind": "build", "isDefault": true }
+    }
+  ]
+}
