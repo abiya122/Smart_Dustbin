@@ -3,7 +3,7 @@
 **An Interactive Web-Based Monitoring Interface for an Arduino-Based Smart Dustbin with Automated Wet and Dry Waste Classification**
 
 IT 114 – Advanced Human Computer Interaction · Caraga State University – Cabadbaran Campus
-Group members: Francis Dean M. Requioma (Group Leader), Rica Gin A. Mojado, Ede Abegil C. Saubon
+Group members: Francis Dean M. Requioma (Group Leader), Ede Abegil C. Saubon, Rica Gin A. Mojado
 
 ## System Description
 
